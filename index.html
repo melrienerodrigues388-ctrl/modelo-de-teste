@@ -190,7 +190,7 @@ function filtros(){
 }
 function cartao(m){
   var b=m.botoes||[];
-  var msg=encodeURIComponent("Olá! Quero o modelo “"+m.titulo+"”"+(m.preco?" (R$ "+m.preco+")":"")+".");
+  var msg=encodeURIComponent("Olá! Quero o modelo de teste: "+m.titulo+(m.preco?" (R$ "+m.preco+")":"")+".");
   var h='<article class="card">';
   if(ok(m.imagem))h+='<img class="foto" src="'+esc(m.imagem)+'" alt="'+esc(m.titulo)+'">';
   if(ok(m.video))h+='<video controls playsinline preload="metadata" src="'+esc(m.video)+'"></video>';
